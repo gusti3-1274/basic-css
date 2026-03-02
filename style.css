@@ -1,0 +1,28 @@
+.description {
+  background-color: yellowgreen;
+  border-radius: 20px;
+}
+
+#lingkaran {
+  width: 120px;
+  height: 120px;
+  background-color: bisque;
+  border-radius: 120px;
+  margin-bottom: 12px;
+}
+
+#lingkaran > p {
+  text-align: center;
+}
+
+div {
+  background-color: violet;
+}
+
+section {
+  background-color: cadetblue;
+}
+
+main {
+  background-color: cadetblue;
+}
